@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Controlinho",
+    "slug": "controlinho",
+    "version": "1.0.0",
+    "web": {
+      "favicon": "./assets/favicon-controlinho.png"
+    },
+    "experiments": {
+      "tsconfigPaths": true
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FED440",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 150
+        }
+      ],
+      [
+        "@react-native-google-signin/google-signin"
+      ]
+    ],
+    "orientation": "portrait",
+    "icon": "./assets/icon-controlinho.png",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon-controlinho.png",
+        "backgroundColor": "#ffffff"
+      },
+      "jsEngine": "hermes",
+      "package": "com.guilhermesl.controlinho",
+       "googleServicesFile": "./google-services.json"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "3598fe9d-e070-4d8d-8975-832d53ef4707"
+      }
+    },
+    "owner": "guilhermesl"
+  }
+}

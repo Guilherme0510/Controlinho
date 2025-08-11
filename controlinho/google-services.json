@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "46642926898",
+    "project_id": "controlinho-app-16a63",
+    "storage_bucket": "controlinho-app-16a63.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46642926898:android:2d44d6b433c88a9894b32b",
+        "android_client_info": {
+          "package_name": "com.guilhermesl.controlinho"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "46642926898-m68lus4gpaf0gc4f7en36clarlptlvgb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.guilhermesl.controlinho",
+            "certificate_hash": "b47cf87aec26ea74031fc88e64ce85b8c46f0898"
+          }
+        },
+        {
+          "client_id": "46642926898-01donrhaevmlbcgbcg6c3bln2fd9l1sl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwOriNcTQGpU3Bi_DomsMjRR1fW_3UU1s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "46642926898-01donrhaevmlbcgbcg6c3bln2fd9l1sl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
